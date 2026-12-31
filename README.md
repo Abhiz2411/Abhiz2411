@@ -11,7 +11,7 @@
 <!-- Typing text -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Computer+Science+Engineer+%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB;DevOps++Enthusiast+%F0%9F%9A%80;%E2%8F%B3+1.5%2B+years+of+exp+in+%E2%9E%A1%EF%B8%8F+;%F0%9F%92%BB+Development+%7C+%E2%9A%99%EF%B8%8F+DevOps;%F0%9F%97%82%EF%B8%8F+Database+Management;%F0%9F%9A%80+Deploying+workflows;%F0%9F%A4%96+Automating+processes;%F0%9F%8C%8D+Worked+with+international+clients;%F0%9F%A7%A0+Strong+analytical+skills;%F0%9F%A4%9D+Team-oriented+mindset;%F0%9F%8E%AF+Delivering+impactful+results" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Lead+AI+Engineer+%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB;GenAI+%7C+Agentic+AI+%7C+DevOps+%F0%9F%9A%80;%E2%8F%B3+3%2B+years+of+exp+in+%E2%9E%A1%EF%B8%8F+;%F0%9F%92%BB+Development+%7C+%E2%9A%99%EF%B8%8F+DevOps;%F0%9F%97%82%EF%B8%8F+Database+Management;%F0%9F%9A%80+Deploying+workflows;%F0%9F%A4%96+Automating+processes;%F0%9F%8C%8D+Worked+with+international+clients;%F0%9F%A7%A0+Strong+analytical+skills;%F0%9F%A4%9D+Team-oriented+mindset;%F0%9F%8E%AF+Delivering+impactful+results" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 <!-- GPRM Profile generated readme -->
 # 💫 About Me:
-👨‍💻 Computer Science Engineer<br>⏳ 1.5+ years of experience in ⬇️<br>💻 Development <br>⚙️ DevOps<br>🗂️ Database Management<br>🚀 Deploying workflows<br>🤖 Automating processes<br>🌍 Worked with international clients<br>🧠 Strong analytical skills<br>🤝 Team-oriented mindset<br>🎯 Delivering impactful results
+👨‍💻 Lead AI Engineer<br>⏳ 3+ years of experience in ⬇️<br>💻 Development <br>⚙️ DevOps<br>🗂️ Database Management<br>🚀 Deploying workflows<br>🤖 Automating processes<br>🌍 Worked with international clients<br>🧠 Strong analytical skills<br>🤝 Team-oriented mindset<br>🎯 Delivering impactful results
 
 
 ## 🌐 Socials:
